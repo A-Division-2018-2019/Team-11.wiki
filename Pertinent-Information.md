@@ -33,8 +33,11 @@ Most of the existing solution require human interference on the machine which is
 
    ### Concept 1:  Conveyer Belt
       Mechanism: 
-
+          
   
+
+--
 
                                            
  
+
