@@ -44,11 +44,11 @@ Do you need sound and light signal in boat? | Object sensor, tactile sensor
 ## Objectives: -
 1. **Collect many types of wastes: -**
 Our product should not be restricted to collect only one type waste. It must diversify its function to accomplish the given task. The mechanism made for to collecting wastes should be tough enough to collect plastic wastes, plastic bottles, organic wastes which include crop debris, food wastes &any type of wastes which is floating on water.
-1. **Less human interference: - **
+1. **Less human interference: -**
 The very basic idea should be satisfied that is to avoid the interference of the operator. This will happen only by the adoption and sustained usage of technology in the workspace.
 1. **It must be stable:**
 To make the product stable it must get through with proper design calculations. It should withstand extreme conditions such as additional load exerted by the water waves and as well as by the wastes which are being collected. 
-1. **Safety for the user: **
+1. **Safety for the user:**
 The product must be user friendly.
 1. Environmental friendly: 
 It should not harm the aquatic animals. It must not have any property that has adverse effect on the water source.
