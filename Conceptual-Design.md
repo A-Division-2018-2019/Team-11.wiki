@@ -3,4 +3,10 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 
 ##  Case Diagram : 
 ![](https://user-images.githubusercontent.com/42349389/45929854-15a4c980-bf75-11e8-8cce-eac08be29f6f.JPG)
+
+## Functional  Structure:
+
+
+
+
      
