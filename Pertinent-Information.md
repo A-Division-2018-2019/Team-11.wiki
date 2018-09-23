@@ -54,7 +54,58 @@ Mechanism : *it sucks all the waste materials inside the boat
 |5|Chain|Chain used to transmit mechanical power from one place to another.|http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf|
 |6|Conveyer belt|conveyor belts, work by using two pulleys that continually loop over the material that rotates over them.| 	https://www.thomasnet.com/about/conveyor-systems-18890608.html|
 |7|Battery| Anelectric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices|https://en.wikipedia.org/wiki/Electric_battery|
-|8|
+|8|Water wheel|The force or the weight of the water on the paddles turns the wheel. The axle of the wheel also turns, and this is used to drive the machine|https://www.forteachersforstudents.com.au/site/themed-curriculum/water-wheels/facts/|
+|9|Propeller|propeller works by thrusting a column of water away from the main body of the ship, thereby producing a reactive force that moves the boat forward.|https://www.quora.com/How-does-a-propeller-work-under-water|
+|10|Rf transmitter|An RF module  is a small electronic device used to transmit and/or receive radio signals between two devices|https://en.wikipedia.org/wiki/RF_module|
+
+
+## Observation 
+### 1.Chain mechanism : 
+helps transfer the energy applied in the front        
+to turn the wheel at the back.Makes it easier to move                                            
+ ![](https://www.bankruptbikeparts.co.uk/image/cache/catalog/168020887-600x400.jpg)
+
+### 2.Gears
+help to transfer rotary motion from shaft to another
+helps the rider to cover distances in a easier way on his 
+basis of interest
+![](https://keyassets.timeincuk.net/inspirewp/live/wp-content/uploads/sites/2/2014/12/Gear-article-main-pic-3.jpg)
+### 3.	Signal receiver in tv :-
+the signal transmitted from the remote through a rf
+transmitter is received through a rf receiver present in the 
+tv. Learning this helps us to understand how to 
+control the bot from the remote 
+![](https://i.ytimg.com/vi/cEHEWo6SPqw/maxresdefault.jpg)
+
+###        4. App to control motion: -
+The App control the motion of boat through the Arduino which is coded to do the task
+![](https://www.androidheadlines.com/wp-content/uploads/2016/04/Remote-Control-Apps-Android-TV-AH-1-1600x1065.jpg)
+
+
+## Price of existing solution :–	
+   69,970 – 3,49,850(price of the small scale weed harvester) 
+
+## References :
+   1.	Sheikh md shaded md Rafique, Dr. Akash langde (2017), design and fabrication of river cleaning machine, IJSART, 3(11) ,8-18
+2.	Rajendra patil, Rahul ignore, sagar ahirrao , amol jadhav , ajay dhummal(2016), study of river harvesting & trash cleaning machine, ICETEMR-16, 884- 894
+3.	William t.haller , mechanical control of aquatic weeds, 43-50 
+4.	New Arduino Bluetooth RC Boat 
+https://www.instructables.com/id/New-Arduino-Bluetooth-RC-Boat/
+5.	RC Boat 
+https://www.instructables.com/id/RC-Boat/
+6.	Ro-Boat: An Autonomous River Cleaning Robot
+https://www.youtube.com/watch?v=j49T4-yNe80
+7.	Autonomous Pond cleaning Bot
+https://www.youtube.com/watch?v=v0yAFNr-Yd0
+8.	Aqua drone remote controlled unmanned river cleaning bot
+http://www.kscst.iisc.ernet.in/spp/41_series/40S_awarded_&_selected_projs_further_devpt/40S_BE_1930.pdf
+
+9.	Aquatic multi-robot system for lake cleaning
+https://www.researchgate.net/publication/268471526_Aquatic_multi-robot_system_for_lake_cleaning
+
+
+
+
 
           
   
