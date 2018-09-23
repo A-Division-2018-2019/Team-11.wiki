@@ -5,6 +5,19 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 ![](https://user-images.githubusercontent.com/42349389/45929854-15a4c980-bf75-11e8-8cce-eac08be29f6f.JPG)
 
 ## Functional  Structure:
+|sl no | Functions | Sub functions|
+|------|-----------|--------------|
+|1|Detection of Waste materials|1) Detecting the plastic wastes 2) Detecting the weed waste 3)	Detecting the food wastes 4) Detecting the bags, wrappers 5) Detecting the toxic materials| 
+|2| Collecting Mechanism |1)Conveyer belt     2)Lifting tool|
+|3|Collectionof wastes|1) weed wastes collected through conveyer belt Inside boat  2) collecting plastic wastes through lifting tool In container |
+|4| Unloading mechanism | 1)hydraulic unloading  2)through manually 
+
+
+
+
+
+
+                            
 
 
 
