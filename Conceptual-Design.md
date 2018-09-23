@@ -12,6 +12,8 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 |3|Collectionof wastes|1) weed wastes collected through conveyer belt Inside boat  2) collecting plastic wastes through lifting tool In container |
 |4| Unloading mechanism | 1)hydraulic unloading  2)through manually 
 
+![](https://user-images.githubusercontent.com/42349389/45930071-36225300-bf78-11e8-9ba0-d28bacb85745.JPG)
+
 
 
 
