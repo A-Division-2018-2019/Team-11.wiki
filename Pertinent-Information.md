@@ -31,12 +31,35 @@ Most of the existing solution require human interference on the machine which is
   
  ## Concepts for Design
 
-   ### Concept 1:  Conveyer Belt
-      Mechanism: 
+   ### Concept 1: Conveyor Belt ![](http://www.scanbelt.com/files/billeder/Cases/Stream_cleaner_.jpg)               
+      Mechanism: *   It takes the waste by the conveyer belt and puts it at the back
+                     in a container.
+                 *  It consists of camera which help the user to detect the waste
+
+###  Concept 2 :Lifting Machine ![](http://krisdedecker.typepad.com/.a/6a00e0099229e8883301156ff3ae43970c-700wi)
+        Mechanism : * it lifts the all plastic and floating materials
+
+###  Concept 3: Sucking 
+Mechanism : *it sucks all the waste materials inside the boat
+
+###  Concept 4: fishing net![](https://images-na.ssl-images-amazon.com/images/I/61Zjwni4VlL._SL500_AC_SS350_.jpg)
+     Mechanism : * it collects all the waste materials inside the water in net 
+
+| sl no | Components or parts used|  Mechanism/working Principle identified             | Links                          |
+|-------|-------------------------|-----------------------------------------------------|--------------------------------|
+|1|Motor|The motor powers a propeller. To steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle. |https://www.explainthatstuff.com/outboardmotors.html|
+|2|Gear|Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another|https://www.creativemechanisms.com/gears|
+|3|Shaft|Transmit torque from motor to chain drive|http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf|
+|4|Sporcket|4 sprockets are mounted on shaft of carrying belt.4 sprocket used to drive the water wheel which is used to float the machine|http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf|
+|5|Chain|Chain used to transmit mechanical power from one place to another.|http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf|
+|6|Conveyer belt|conveyor belts, work by using two pulleys that continually loop over the material that rotates over them.| 	https://www.thomasnet.com/about/conveyor-systems-18890608.html|
+|7|Battery| Anelectric battery is a device consisting of one or more electrochemical cells with external connections provided to power electrical devices|https://en.wikipedia.org/wiki/Electric_battery|
+|8|
+
           
   
 
---
+
 
                                            
  
