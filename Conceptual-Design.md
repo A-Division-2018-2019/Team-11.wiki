@@ -13,6 +13,7 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 |4| Unloading mechanism | 1)hydraulic unloading  2)through manually 
 
 ![](https://user-images.githubusercontent.com/42349389/45930071-36225300-bf78-11e8-9ba0-d28bacb85745.JPG)
+![](https://user-images.githubusercontent.com/42349389/45930211-b2b63100-bf7a-11e8-93b8-2a5257d407f1.JPG)
 
 
 
