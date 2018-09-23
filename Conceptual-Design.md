@@ -15,6 +15,24 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 ![](https://user-images.githubusercontent.com/42349389/45930071-36225300-bf78-11e8-9ba0-d28bacb85745.JPG)
 ![](https://user-images.githubusercontent.com/42349389/45930211-b2b63100-bf7a-11e8-93b8-2a5257d407f1.JPG)
 
+### Black box
+![](https://user-images.githubusercontent.com/42349389/45930233-31ab6980-bf7b-11e8-8df8-1ebb6ec8db3d.png)
+
+###  Morphological chart
+|Function    | Mean 1    |Mean 2     | Mean 3    |   mean 4|
+|------------|-----------|-----------|-----------|---------|
+|1.Removes weed|conveyor belt|Picking bucket|sucking|finishing net|
+|2.Detect waste|tactile sensor|camera|manual||
+|3.control|Phone|remote|Hand gestures|
+|4.power|Battery |Solar power|Hydraulic power|
+|5.body made of	Wood|fiberglass|Styrofoam|Styrene sheet|
+|6.unloading |Hydraulic mechanism|Manually| 
+
+
+## Conceptual Models: 
+
+concept 1: Conveyor Belt
+          
 
 
 
