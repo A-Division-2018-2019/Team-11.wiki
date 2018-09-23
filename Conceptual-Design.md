@@ -35,6 +35,7 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 ![](https://user-images.githubusercontent.com/42349389/45930354-b21e9a00-bf7c-11e8-8309-ccfcbe288e2d.jpg)
 
 ### concept 2: Lifting machine
+![](https://user-images.githubusercontent.com/42349389/45930416-ab445700-bf7d-11e8-83f3-b0c22d59a169.jpg)
 
 
 
@@ -45,6 +46,17 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 
 ### Concept 4: Finishing machine 
 ![](https://user-images.githubusercontent.com/42349389/45930396-5e608080-bf7d-11e8-85b8-c4c06d92db38.jpg)
+
+
+### Assign weightage for the stated Objectives
+|**Objectives**|**Weightage**|
+|--------------|-------------|
+|Safety	|8|
+|Collecting types of waste|7|
+|Portability|4|
+|Use of standard parts|6|
+|Cost|5|
+ 
 
 
 
