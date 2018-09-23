@@ -34,7 +34,15 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 ### concept 1: Conveyor Belt
 ![](https://user-images.githubusercontent.com/42349389/45930354-b21e9a00-bf7c-11e8-8309-ccfcbe288e2d.jpg)
 
-### concept 3: Lifting machine
+### concept 2: Lifting machine
+
+
+
+### Concept 3: Sucking machine 
+
+
+
+### Concept 4: Finishing machine 
 
 
 
