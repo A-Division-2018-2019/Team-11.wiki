@@ -40,8 +40,7 @@ Unkal lake is suffering from many problems, therefore design a boat which collec
 
 
 ### Concept 3: Sucking machine 
-![]( https://user-images.githubusercontent.com/42349389/45930391-3c66fe00-bf7d-11e8-9088-6d1c19ec123a.jpg)
-
+![](https://user-images.githubusercontent.com/42349389/45937655-bd56e180-bfdf-11e8-92bc-8d53e3c0c6ef.jpg)
 
 
 ### Concept 4: Finishing machine 
