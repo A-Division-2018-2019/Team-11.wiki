@@ -32,6 +32,13 @@
     Now the base is ready and is also ready to float on water , now the next sprint is about movement which is connected 
     with the PVC pipes.
 
+
+
+![img-20181204-wa0022](https://user-images.githubusercontent.com/42775411/49459196-82113400-f814-11e8-838c-a2256c800afa.jpg)
+![img-20181204-wa0025](https://user-images.githubusercontent.com/42775411/49459199-82a9ca80-f814-11e8-9583-456a0f1d4300.jpg)
+
+
+
 ## Testing 
  
   1.Testing plan
