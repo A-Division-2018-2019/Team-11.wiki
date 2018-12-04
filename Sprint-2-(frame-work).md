@@ -3,7 +3,8 @@
 ## Planning 
 
 1.Subsystem identified
- a floating
+ 
+  Floating
 
 2.Details for integration aspects for next sub system  
   In this sprint we looked after the frame work and make sure by calculating the center of gravity so that it floats 
