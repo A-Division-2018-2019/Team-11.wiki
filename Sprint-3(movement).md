@@ -11,6 +11,8 @@ this is the last sprint in which we are looking after the movement of the boat .
 
 4.Extended electronic circuit diagram
 
+![20181204_152310](https://user-images.githubusercontent.com/42406223/49438403-4494b280-f7e4-11e8-85e7-7f0862b3dc60.jpg)
+
 
 5. Extended flowchart
 
