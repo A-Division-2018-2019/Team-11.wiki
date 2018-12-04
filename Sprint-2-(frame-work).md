@@ -3,9 +3,9 @@
 ## Planning 
 
 1.Subsystem identified
- a.floating
+ a floating
 
-2.Details for integration aspects for next sub system 👍 
+2.Details for integration aspects for next sub system  
   In this sprint we looked after the frame work and make sure by calculating the center of gravity so that it floats 
   without any problem.In sprint 1 we have built about conveyor belt in sprint 2 we are building base of bot. for base we 
   have taken PVC pipe so that it can float on the water above that we have also used aluminum rod for support of conveyor 
