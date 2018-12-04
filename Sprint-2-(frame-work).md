@@ -1,6 +1,6 @@
 # Building mechanism
 
-## planning 
+## Planning 
 
 1.Subsystem identified
  a.floating
