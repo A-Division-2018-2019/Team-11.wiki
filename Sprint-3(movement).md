@@ -16,6 +16,9 @@ this is the last sprint in which we are looking after the movement of the boat .
 
 5. Extended flowchart
 
+![img-20181204-wa0023](https://user-images.githubusercontent.com/42406223/49491424-1661b200-f87a-11e8-865a-7d19f7a0d3eb.jpg)
+
+
 
 6.BOM
 * 12 volt 2200 rpm dc motor- 2
@@ -39,3 +42,4 @@ The boat was tested in the tank built in clite.
 
 The boat performed successfully.  It floated in water with no issue. It performed
 The function of cleaning and movement perfectly 
+![img-20181204-wa0010](https://user-images.githubusercontent.com/42406223/49491428-1bbefc80-f87a-11e8-938b-efbc1c4caa38.jpg)
