@@ -32,6 +32,13 @@
 ![](https://user-images.githubusercontent.com/42349389/49441758-73fbed00-f7ed-11e8-9ffe-edde61fd04b8.JPG )
 ![](https://user-images.githubusercontent.com/42349389/49442489-a9093f00-f7ef-11e8-95da-4875adaf29d4.JPG)
 
+## 3D model of Bot
+
+
+![](https://user-images.githubusercontent.com/42349389/49486694-7c900a00-f865-11e8-8dae-77b070501804.jpg)
+
+
+![](https://user-images.githubusercontent.com/42349389/49486695-7c900a00-f865-11e8-88b8-d8f52dfb8da2.jpg)
 
 # Sprint 1: Building Phase 
 
